@@ -15,7 +15,7 @@ Welke voordelen en risico's heeft het gebruik van AI en algoritmen bij het toeke
 
 ## Visualisaties
 
-![Portfolio-overzicht met drie grafieken over huishoudsamenstelling, opleidingsniveau en geboorteland](visuals/portfolio-overzicht.png)
+![Portfolio-overzicht met drie grafieken over huishoudsamenstelling, opleidingsniveau en geboorteland](portfolio-overzicht.png)
 
 De afbeelding is een achteraf samengestelde portfolio-visualisatie van de cijfers die in de teksttoelichtingen van het oorspronkelijke Power BI-rapport staan. Het is geen screenshot of native export uit Power BI. De cijfers zijn niet opnieuw berekend met het oorspronkelijke datamodel.
 
